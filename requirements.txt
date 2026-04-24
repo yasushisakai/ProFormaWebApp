@@ -31,7 +31,6 @@ mdurl==0.1.2
 narwhals==2.8.0
 numpy==2.2.6
 numpy-financial==1.0.0
-openai==2.4.0
 packaging==25.0
 pandas==2.3.3
 pillow==11.3.0
